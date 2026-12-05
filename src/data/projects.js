@@ -24,6 +24,34 @@ export const projects = [
       "Cloud Firestore",
       "Firebase Auth",
     ],
+    sensibleData: false,
+  },
+  {
+    id: "hgsc_scores",
+    title: "HGSC Scores - Calculadora Clínica PWA (NEWS2 & SAPS 3)",
+    heroImageKey: "app_scores/desktop/add.PNG",
+    imagePath: "app_scores",
+    description:
+      "Aplicativo Web Progressivo (PWA) desenvolvido para a equipe médica do Hospital Geral de Senador Canedo (HGSC). A ferramenta automatiza o cálculo de escores clínicos críticos de Enfermaria e UTI com funcionamento 100% offline após autenticação, controle de acesso por perfil e vitrine institucional integrada.",
+    projectLink: "",
+    repoLink: "",
+    features: [
+      "Calculadora NEWS2 (Enfermaria) completa com suporte à Escala 2 de SpO2 (DPOC/Hipercápnica) cruzada com uso de oxigênio, escala de consciência ACVPU e alerta para parâmetro vermelho isolado",
+      "Calculadora SAPS 3 (UTI) implementada com os algoritmos oficiais de Moreno et al. (2005), incluindo offset de 16 pontos e equações de regressão para estimativa de mortalidade (Global e América Latina)",
+      "Arquitetura PWA instalável em Android, iOS e Desktop com suporte offline via Service Worker e persistência de sessão local por 15 dias",
+      "Controle de acesso baseado em perfis (Equipe e Administrador) integrado ao Cloud Firestore, com painel administrativo para alteração dinâmica de senhas e logout remoto automático via timestamp",
+      "Interface responsiva otimizada para uso rápido em plantões hospitalares, com layout sem rolagem em dispositivos móveis (100dvh) e alertas customizados",
+    ],
+    technologies: [
+      "Angular 17",
+      "TypeScript",
+      "Signals",
+      "PWA",
+      "Firebase Hosting",
+      "Cloud Firestore",
+      "CSS 3",
+    ],
+    sensibleData: false,
   },
   {
     id: "agendamento_caminhoes_fox",
@@ -47,6 +75,7 @@ export const projects = [
       "Node.js",
       "MongoDB",
     ],
+    sensibleData: true,
   },
   {
     id: "indicacao_mesa_fox",
@@ -70,6 +99,7 @@ export const projects = [
       "Node.js",
       "MongoDB",
     ],
+    sensibleData: true,
   },
   {
     id: "sga_online",
