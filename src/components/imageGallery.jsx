@@ -1,8 +1,8 @@
 import { useState, useEffect } from 'react';
 //importa todas as imagens possíveis
-const allImageModules = import.meta.glob('../assets/images/**/*.{png,jpg,jpeg,svg}');
+const allImageModules = import.meta.glob('../assets/images/**/*.{png,PNG,jpg,JPG,jpeg,JPEG,svg,SVG}');
 
-const allImages = import.meta.glob('../assets/images/**/*.{png,jpg,jpeg,svg}', {
+const allImages = import.meta.glob('../assets/images/**/*.{png,PNG,jpg,JPG,jpeg,JPEG,svg,SVG}', {
     eager: true,
     import: 'default'
 })

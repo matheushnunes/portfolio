@@ -6,7 +6,7 @@ export default function Footer() {
             <p>
                 Desenvolvido por
                 <a href="https://github.com/matheushnunes" target='_blank'>
-                    <img src={logoGitHub} alt="logo do gitHub"/>
+                    <img src={logoGitHub} alt="logo do gitHub" className='logo_github' />
                     matheushnunes
                 </a>
             </p>

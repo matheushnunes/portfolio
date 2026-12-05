@@ -1,5 +1,5 @@
 import { useNavigate } from 'react-router-dom'
-const images = import.meta.glob('/src/assets/images/**/*.{png,jpg,jpeg,svg}', {
+const images = import.meta.glob('/src/assets/images/**/*.{png,PNG,jpg,JPG,jpeg,JPEG,svg,SVG}', {
     eager: true,
     import: 'default'
 });
