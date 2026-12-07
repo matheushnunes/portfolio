@@ -4,6 +4,11 @@
     box-sizing: border-box;
 }
 
+html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+}
+
 :root.dark-mode {
     --main-color: #222222;
     --main-color-1: #1C1C1C;
@@ -276,7 +281,7 @@ main section {
     justify-content: center;
     padding: 1.5rem;
     text-align: center;
-    max-width: 100rem;
+    max-width: min(100rem, 100%);
     padding-bottom: 10rem;
 }
 
@@ -296,9 +301,10 @@ main section {
 
 h1 {
     text-align: center;
-    font: bolder clamp(2rem, 7vw, 7rem) "Audiowide", sans-serif;
+    font: bolder clamp(1.6rem, 6.6vw, 7rem) "Audiowide", sans-serif;
     margin: 0;
     overflow: hidden;
+    white-space: nowrap;
     text-wrap: nowrap;
 }
 
@@ -954,6 +960,7 @@ h1 {
         flex-direction: column;
         align-items: center;
         gap: 2rem;
+        white-space: nowrap;
         text-wrap: nowrap;
     }
 
