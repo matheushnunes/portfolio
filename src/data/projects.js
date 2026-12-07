@@ -1,5 +1,32 @@
 export const projects = [
   {
+    id: "hgsc_fila",
+    title: "Sistema de Gestão de Filas em Tempo Real (HGSC)",
+    heroImageKey: "hgsc_fila/desktop/cliente.PNG",
+    imagePath: "hgsc_fila",
+    description:
+      "Aplicação Web Progressiva (PWA) desenvolvida para o Hospital Geral de Senador Canedo (HGSC) com foco na organização e transparência do fluxo de atendimento. O sistema conecta o painel operacional da recepção à tela pública mobile dos pacientes em tempo real, permitindo acompanhar a lotação do hospital de casa ou na sala de espera e receber alertas instantâneos na hora da chamada.",
+    projectLink: "https://fila.itga.social.br",
+    repoLink: "",
+    features: [
+      "Painel de Controle da Recepção em tempo real para emissão e chamada de senhas por setor (Laboratório, Raio-X, Ultrassom, Consultas por especialidade, Tomografia e Endoscopia) com ordenação automática por prioridade (Prioridade, Particular e Normal)",
+      "Interface pública mobile-first acessível via portal institucional ou QR Code fixo na recepção, permitindo que pacientes acompanhem a fila e a lotação dos setores antes mesmo de sair de casa",
+      "Rastreamento individual de senha com persistência local (localStorage), cálculo dinâmico de posição na fila via Cloud Firestore (onSnapshot) e alertas sonoros via Web Audio API com vibração no celular ao ser chamado",
+      "Botão universal de instalação PWA com captura do prompt nativo no Android/Desktop e modal interativo passo a passo para instalação no iOS (Safari)",
+      "Arquitetura Serverless integrada ao ecossistema Firebase com deploy multi-site em subdomínio personalizado (fila.itga.social.br) e histórico otimizado por data de referência",
+    ],
+    technologies: [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Vite",
+      "PWA",
+      "Firebase Hosting",
+      "Cloud Firestore",
+    ],
+    sensibleData: false,
+  },
+  {
     id: "itga_social",
     title: "Portal Institucional ITGA & Gestão Hospitalar (HGSC)",
     heroImageKey: "itga_social/desktop/inicial.PNG",
@@ -29,7 +56,7 @@ export const projects = [
   {
     id: "hgsc_scores",
     title: "HGSC Scores - Calculadora Clínica PWA (NEWS2 & SAPS 3)",
-    heroImageKey: "app_scores/desktop/add.PNG",
+    heroImageKey: "app_scores/desktop/inicial.PNG",
     imagePath: "app_scores",
     description:
       "Aplicativo Web Progressivo (PWA) desenvolvido para a equipe médica do Hospital Geral de Senador Canedo (HGSC). A ferramenta automatiza o cálculo de escores clínicos críticos de Enfermaria e UTI com funcionamento 100% offline após autenticação, controle de acesso por perfil e vitrine institucional integrada.",
