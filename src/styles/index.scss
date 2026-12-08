@@ -40,6 +40,11 @@ html {
     font-size: 0.625rem;
     /* 10px */
 }
+
+.invert {
+    filter: invert(1);
+}
+
 .light-mode {
     .menu-hamburguer {
         filter: invert(0);
@@ -52,6 +57,11 @@ html {
     }
     .btn-exit-fullscreen {
         filter: invert(1);
+    }
+    .text-about {
+        strong {
+            color: var(--blue);
+        }
     }
 }
 
@@ -528,125 +538,124 @@ h1 {
     }
 
     .skill:nth-of-type(2) {
-        transition: opacity 1s ease .3s, transform 1s ease .3s;
+        transition: opacity 1s ease .175s, transform 1s ease .175s;
         opacity: 1;
         transform: translateX(0);
     }
 
     .skill:nth-of-type(3) {
-        transition: opacity 1s ease .6s, transform 1s ease .6s;
+        transition: opacity 1s ease .35s, transform 1s ease .35s;
         opacity: 1;
         transform: translateX(0);
     }
 
     .skill:nth-of-type(4) {
-        transition: opacity 1s ease .9s, transform 1s ease .9s;
+        transition: opacity 1s ease .525s, transform 1s ease .525s;
         opacity: 1;
         transform: translateX(0);
     }
 
     .skill:nth-of-type(5) {
-        transition: opacity 1s ease 1.2s, transform 1s ease 1.2s;
+        transition: opacity 1s ease .7s, transform 1s ease .7s;
         opacity: 1;
         transform: translateX(0);
     }
 
     .skill:nth-of-type(6) {
-        transition: opacity 1s ease 1.5s, transform 1s ease 1.5s;
+        transition: opacity 1s ease .875s, transform 1s ease .875s;
         opacity: 1;
         transform: translateX(0);
     }
 
     .skill:nth-of-type(7) {
-        transition: opacity 1s ease 1.8s, transform 1s ease 1.8s;
+        transition: opacity 1s ease 1.05s, transform 1s ease 1.05s;
         opacity: 1;
         transform: translateX(0);
     }
 
     .skill:nth-of-type(8) {
-        transition: opacity 1s ease 2.1s, transform 1s ease 2.1s;
+        transition: opacity 1s ease 1.225s, transform 1s ease 1.225s;
         opacity: 1;
         transform: translateX(0);
     }
 
     .skill:nth-of-type(9) {
-        transition: opacity 1s ease 2.4s, transform 1s ease 2.4s;
+        transition: opacity 1s ease 1.4s, transform 1s ease 1.4s;
         opacity: 1;
         transform: translateX(0);
     }
 
     .skill:nth-of-type(10) {
-        transition: opacity 1s ease 2.7s, transform 1s ease 2.7s;
+        transition: opacity 1s ease 1.575s, transform 1s ease 1.575s;
         opacity: 1;
         transform: translateX(0);
     }
 
     .skill:nth-of-type(11) {
-        transition: opacity 1s ease 3s, transform 1s ease 3s;
+        transition: opacity 1s ease 1.75s, transform 1s ease 1.75s;
         opacity: 1;
         transform: translateX(0);
     }
 
     .skill:nth-of-type(12) {
-        transition: opacity 1s ease 3.3s, transform 1s ease 3.3s;
+        transition: opacity 1s ease 1.925s, transform 1s ease 1.925s;
         opacity: 1;
         transform: translateX(0);
     }
 
     .skill:nth-of-type(13) {
-        transition: opacity 1s ease 3.6s, transform 1s ease 3.6s;
+        transition: opacity 1s ease 2.1s, transform 1s ease 2.1s;
         opacity: 1;
         transform: translateX(0);
     }
 
     .skill:nth-of-type(14) {
-        transition: opacity 1s ease 3.9s, transform 1s ease 3.9s;
+        transition: opacity 1s ease 2.275s, transform 1s ease 2.275s;
         opacity: 1;
         transform: translateX(0);
     }
 
     .skill:nth-of-type(15) {
-        transition: opacity 1s ease 4.2s, transform 1s ease 4.2s;
+        transition: opacity 1s ease 2.45s, transform 1s ease 2.45s;
         opacity: 1;
         transform: translateX(0);
     }
 
     .skill:nth-of-type(16) {
-        transition: opacity 1s ease 4.5s, transform 1s ease 4.5s;
+        transition: opacity 1s ease 2.625s, transform 1s ease 2.625s;
         opacity: 1;
         transform: translateX(0);
     }
 
     .skill:nth-of-type(17) {
-        transition: opacity 1s ease 4.8s, transform 1s ease 4.8s;
+        transition: opacity 1s ease 2.8s, transform 1s ease 2.8s;
         opacity: 1;
         transform: translateX(0);
     }
 
     .skill:nth-of-type(18) {
-        transition: opacity 1s ease 5.1s, transform 1s ease 5.1s;
+        transition: opacity 1s ease 2.975s, transform 1s ease 2.975s;
         opacity: 1;
         transform: translateX(0);
     }
 
     .skill:nth-of-type(19) {
-        transition: opacity 1s ease 5.4s, transform 1s ease 5.4s;
+        transition: opacity 1s ease 3.15s, transform 1s ease 3.15s;
         opacity: 1;
         transform: translateX(0);
     }
 
     .skill:nth-of-type(20) {
-        transition: opacity 1s ease 5.7s, transform 1s ease 5.7s;
+        transition: opacity 1s ease 3.325s, transform 1s ease 3.325s;
         opacity: 1;
         transform: translateX(0);
     }
 
     .skill:nth-of-type(21) {
-        transition: opacity 1s ease 6s, transform 1s ease 6s;
+        transition: opacity 1s ease 3.5s, transform 1s ease 3.5s;
         opacity: 1;
         transform: translateX(0);
     }
-
 }
 
 /* CSS Atualizado */
