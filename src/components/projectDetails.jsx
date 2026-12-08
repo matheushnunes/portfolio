@@ -1,13 +1,17 @@
 import { useLocation, useNavigate } from "react-router-dom";
-import { useState, useEffect } from "react";
+import { useLayoutEffect } from "react";
 import ImageGallery from "./imageGallery.jsx";
 import "../styles/projectDetails.css";
 
 export default function ProjectDetails() {
-  const { state } = useLocation(); // Acessa o estado enviado
+  const location = useLocation();
+  const { state } = location; // Acessa o estado enviado
   const { projectData } = state || {};
-  const [images, setImages] = useState([]);
   const navigate = useNavigate();
+
+  useLayoutEffect(() => {
+    window.scrollTo(0, 0);
+  }, [location.key]);
 
   return (
     <main>
