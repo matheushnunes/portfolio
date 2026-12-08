@@ -19,7 +19,7 @@ export default function ProjectDetails() {
           &lt; voltar
         </button>
         <h1>{projectData.title}</h1>
-        <div className="main">
+        <div className="main  max-width">
           <div className="images">
             <div className="desktopImages">
               <ImageGallery

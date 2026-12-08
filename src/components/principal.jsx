@@ -103,7 +103,7 @@ export default function Principal() {
         ref={(el) => registerElement(el, 0.25)}
       >
         <h2 className="section-title-h2">Habilidades</h2>
-        <div className="container-skills">
+        <div className="container-skills max-width ">
           {skills.map((skill, idx) => (
             <div
               className="skill"
@@ -138,7 +138,7 @@ export default function Principal() {
         id="projects"
       >
         <h2 className="section-title-h2">Projetos</h2>
-        <div className="container-projects">
+        <div className="container-projects max-width ">
           {projects.map((project, idx) => (
             <Project
               key={idx}
